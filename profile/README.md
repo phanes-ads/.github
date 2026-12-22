@@ -19,6 +19,8 @@ At its core is a deterministic rule engine, not a black box: every recommendatio
 
 Most ad accounts run on numbers that are partly wrong, and most advice about them sounds sure of itself without being grounded in data. We want advertisers to have a better starting point, so we share part of our method for free, as skills for AI agents. Use them with Claude Code, Cursor, Codex and other agents that read `SKILL.md` files.
 
+Building Phanes, we do not only make commercial things - we also share what may help others. We want to pass on the knowledge we have gathered to everyone who builds their own solutions with AI, not only in advertising. Some of what we publish here is about ads, and some will be general tools and lessons for builders.
+
 ## What you will find here
 
 | Repository | What it is |
@@ -50,6 +52,8 @@ Our skills are free and will stay free. The one thing we ask in return is a star
 **Phanes audytuje, planuje i wykonuje kampanie na Google Ads i Meta Ads.** W jego rdzeniu jest deterministyczny silnik reguł, a nie czarna skrzynka: każda rekomendacja ma dowody z Twojego konta, a każda zmiana na koncie czeka na Twoją zgodę.
 
 **Po co to publikujemy.** Większość kont reklamowych działa na liczbach, które są częściowo błędne, a większość porad o nich brzmi pewnie, choć nie opiera się na danych. Chcemy dać reklamodawcom lepszy punkt wyjścia, więc za darmo dzielimy się częścią naszej metody w formie skilli dla agentów AI. Działają w Claude Code, Cursorze, Codeksie i innych agentach, które czytają pliki `SKILL.md`.
+
+Tworząc Phanesa, nie robimy tylko rzeczy komercyjnych - dzielimy się też tym, co może przydać się innym. Wiedzą, którą zebraliśmy, chcemy podzielić się z każdym, kto buduje własne rozwiązania z pomocą AI, nie tylko w reklamie. Część tego, co tu publikujemy, dotyczy reklam, a część będzie ogólnymi narzędziami i lekcjami dla twórców.
 
 **Co tu znajdziesz.** Repozytorium [phanes-skills](https://github.com/phanes-ads/phanes-skills) z darmowymi skillami: audyt Google Ads i Meta Ads, sprawdzenie, czy liczby konwersji można uznać za wiarygodne, wiedza o tym, co działa, a co marnuje budżet, oraz bezpieczna procedura zmian na działającym koncie. Skille odpowiadają także po polsku.
 
