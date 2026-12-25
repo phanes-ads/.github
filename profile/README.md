@@ -1,6 +1,9 @@
 <p align="center">
   <a href="https://getphanes.com/?utm_source=github&utm_medium=org-profile&utm_campaign=phanes-ads">
-    <img src="https://raw.githubusercontent.com/phanes-ads/.github/main/profile/phanes-logo-horizontal.png" alt="Phanes" width="460">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/phanes-ads/.github/main/profile/phanes-logo-dark.png">
+      <img src="https://raw.githubusercontent.com/phanes-ads/.github/main/profile/phanes-logo-light.png" alt="Phanes" width="340">
+    </picture>
   </a>
 </p>
 
